@@ -6,7 +6,7 @@
 
 ### What I Work On
 
-- VM 기반 수집 시스템의 GKE·Managed Kafka 전환 공동 수행: 운영 트래픽 미러링으로 신규 환경 사전 검증, 운영 전환 절차 정리와 단계별 진행
+- VM 기반 수집 시스템의 GKE·Managed Kafka 전환: 운영 전환 절차 정리와 단계별 진행 담당, 운영 트래픽 미러링으로 신규 환경 사전 검증
 - 트래픽 급증 구간 분석을 바탕으로 한 HPA 설정 변경, Spot·On-Demand 혼합 Node Pool 운영
 - Gateway API 전환 후 503 증가 분석: Load Balancer 로그와 Probe 실패 기록 대조
 - MQL에서 PromQL로의 모니터링 전환과 Alert 오탐 원인 분석
